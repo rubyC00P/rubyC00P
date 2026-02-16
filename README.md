@@ -9,7 +9,7 @@ I split my time between:
 - Automating boring tasks
 - Tuning engines and debugging system wiring
 - Designing aquascapes that keep both fish and filters happy
-- Learning more about AI for 3D modeling and asset creation
+- Learning more about AI and 3D modeling and asset creation
 
 I like systems that are elegant, maintainable, and just a little overengineered.
 
